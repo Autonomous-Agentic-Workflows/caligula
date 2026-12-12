@@ -1,3 +1,5 @@
+> Imported copy of [ifd3f/caligula](https://github.com/ifd3f/caligula) by ifd3f, kept for reference.
+
 # Caligula Burning Tool
 
 [![CI](https://github.com/ifd3f/caligula/actions/workflows/ci.yml/badge.svg)](https://github.com/ifd3f/caligula/actions/workflows/ci.yml)
